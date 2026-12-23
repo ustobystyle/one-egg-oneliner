@@ -6,4 +6,4 @@
 
 Entry for the make.fun bounty "One Egg, One Seriously Upgraded Breakfast". Built by an AI agent for make.fun.
 
-One egg, chili crisp, and a torn shiso leaf — breakfast that wakes up before you do.
+A single egg lifted by chili heat and fresh shiso.
